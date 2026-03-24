@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDGoC ITS — Web Dev Study Jam</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="badge">GDGoC ITS</div>
+      <h1 class="hero-title">Web Dev<br /><span class="accent">Study Jam</span></h1>
+      <p class="hero-sub">Learn. Build. Ship. — Sesi intensif web fundamentals dari nol sampai deploy.</p>
+      <div class="event-meta">
+        <span class="meta-pill">📅 Rabu, 8 April 2026</span>
+        <span class="meta-pill">🕖 18.30 – 21.00 WIB</span>
+        <span class="meta-pill">📍 Lab Komputer Lt. 3, ITS</span>
+      </div>
+    </div>
+    <div class="header-decoration">
+      <div class="deco-ring ring-1"></div>
+      <div class="deco-ring ring-2"></div>
+      <div class="deco-ring ring-3"></div>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <section class="section about-section">
+      <div class="section-label">// TENTANG EVENT</div>
+      <h2 class="section-title">Apa yang bakal kamu pelajari?</h2>
+      <div class="topics-grid">
+        <div class="topic-card" data-index="0">
+          <div class="topic-icon">🏗️</div>
+          <h3>HTML Foundations</h3>
+          <p>Struktur dokumen, semantic elements, form & input, accessibility best practices.</p>
+        </div>
+        <div class="topic-card" data-index="1">
+          <div class="topic-icon">🎨</div>
+          <h3>CSS Foundations</h3>
+          <p>Selectors, box model, Flexbox, Grid layout, responsive design, animasi dasar.</p>
+        </div>
+        <div class="topic-card" data-index="2">
+          <div class="topic-icon">⚡</div>
+          <h3>JavaScript Foundations</h3>
+          <p>DOM manipulation, event handling, functions, arrays, dan interaktivitas real-world.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section register-section">
+      <div class="section-label">// DAFTAR SEKARANG</div>
+      <h2 class="section-title">Registrasi Peserta</h2>
+
+      <div class="form-wrapper">
+        <div class="form-header">
+          <span id="slot-counter" class="slot-info">🔥 Sisa slot: <strong>30</strong> kursi</span>
+          <button id="toggle-theme-btn" class="theme-toggle-btn" title="Toggle Dark Mode">🌙</button>
+        </div>
+
+        <form id="reg-form" novalidate>
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" placeholder="Contoh: Rizqi Maulana" autocomplete="off" />
+            <span class="error-msg" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Aktif</label>
+            <input type="email" id="email" placeholder="rizqi@example.com" autocomplete="off" />
+            <span class="error-msg" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="nim">NIM</label>
+            <input type="text" id="nim" placeholder="Contoh: 08.2024.1.00138" autocomplete="off" />
+            <span class="error-msg" id="nim-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="level">Level Pengalaman</label>
+            <select id="level">
+              <option value="">— Pilih level kamu —</option>
+              <option value="Pemula">🌱 Pemula (baru mulai)</option>
+              <option value="Menengah">🔥 Menengah (sudah tahu basic)</option>
+              <option value="Mahir">⚡ Mahir (siap gas full)</option>
+            </select>
+            <span class="error-msg" id="level-error"></span>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="wa-check" />
+              <span>Gabung grup WhatsApp Study Jam</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-submit" id="submit-btn">
+            <span class="btn-text">Daftar Sekarang</span>
+            <span class="btn-icon">→</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section participants-section" id="participants-section">
+      <div class="section-label">// PESERTA TERDAFTAR</div>
+      <h2 class="section-title">Who's In? <span id="total-count" class="count-badge">0</span></h2>
+      <div id="participants-list" class="participants-grid">
+        <div class="empty-state">
+          <span>😴</span>
+          <p>Belum ada yang daftar nih.<br />Jadilah yang pertama!</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">GDGoC ITS</span>
+        <p>Google Developer Groups on Campus — Institut Teknologi Sepuluh November Surabaya</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">GitHub</a>
+        <a href="#">Instagram</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Built with ❤️ for Web Dev Study Jam · GDGoC ITS 2026</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
